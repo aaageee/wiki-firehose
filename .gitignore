@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# local runtime state (the committed sample is kept on purpose)
+data/sink/
+data/state/
+data/sample/live-capture.ndjson
+dashboard/index.html
+dashboard/data.json
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
